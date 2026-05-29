@@ -9,13 +9,13 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg:        #0d0d14;
-      --surface:   #16161f;
-      --card:      #1e1e2e;
-      --border:    #2a2a3d;
-      --primary:   #7c3aed;
-      --accent:    #a855f7;
-      --glow:      #c084fc;
+      --bg:        #040d12;
+      --surface:   #071520;
+      --card:      #0b1f2e;
+      --border:    #122a3d;
+      --primary:   #0891b2;
+      --accent:    #06b6d4;
+      --glow:      #67e8f9;
       --text:      #e2e8f0;
       --muted:     #94a3b8;
       --white:     #ffffff;
@@ -59,9 +59,9 @@
     .btn-primary {
       background: linear-gradient(135deg, var(--primary), var(--accent));
       color: var(--white);
-      box-shadow: 0 0 24px rgba(124,58,237,.4);
+      box-shadow: 0 0 24px rgba(8,145,178,.4);
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(168,85,247,.65); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(6,182,212,.65); }
 
     .btn-outline {
       background: transparent;
@@ -73,14 +73,14 @@
     .tag {
       display: inline-block;
       padding: .3rem 1rem;
-      background: rgba(124,58,237,.15);
+      background: rgba(8,145,178,.15);
       color: var(--glow);
       border-radius: 50px;
       font-size: .78rem;
       font-weight: 700;
       letter-spacing: .08em;
       text-transform: uppercase;
-      border: 1px solid rgba(124,58,237,.35);
+      border: 1px solid rgba(8,145,178,.35);
       margin-bottom: 1rem;
     }
 
@@ -108,7 +108,7 @@
       transition: background .4s, backdrop-filter .4s;
     }
     nav.scrolled {
-      background: rgba(13,13,20,.88);
+      background: rgba(4,13,18,.88);
       backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--border);
     }
@@ -175,7 +175,7 @@
     }
     .blob-1 { width: 600px; height: 600px; background: var(--primary); top: -200px; left: -150px; }
     .blob-2 { width: 420px; height: 420px; background: var(--accent); bottom: -120px; right: -100px; animation-delay: -4s; }
-    .blob-3 { width: 280px; height: 280px; background: #ec4899; top: 42%; left: 56%; animation-delay: -2s; }
+    .blob-3 { width: 280px; height: 280px; background: #f97316; top: 42%; left: 56%; animation-delay: -2s; }
 
     @keyframes blobFloat {
       from { transform: translate(0,0) scale(1); }
@@ -187,8 +187,8 @@
       position: absolute;
       inset: 0;
       background-image:
-        linear-gradient(rgba(124,58,237,.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(124,58,237,.05) 1px, transparent 1px);
+        linear-gradient(rgba(8,145,178,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(8,145,178,.05) 1px, transparent 1px);
       background-size: 60px 60px;
     }
 
@@ -207,8 +207,8 @@
       align-items: center;
       gap: .5rem;
       padding: .4rem 1rem;
-      background: rgba(124,58,237,.14);
-      border: 1px solid rgba(124,58,237,.38);
+      background: rgba(8,145,178,.14);
+      border: 1px solid rgba(8,145,178,.38);
       border-radius: 50px;
       font-size: .8rem;
       color: var(--glow);
@@ -234,7 +234,7 @@
       margin-bottom: 1.4rem;
     }
     .hero-title .grad {
-      background: linear-gradient(135deg, var(--primary), var(--glow), #ec4899);
+      background: linear-gradient(135deg, var(--primary), var(--glow), #f97316);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -259,7 +259,7 @@
       padding: 1.5rem;
       width: 100%;
       max-width: 400px;
-      box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(124,58,237,.25);
+      box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(8,145,178,.25);
       position: relative;
       transition: transform var(--t);
     }
@@ -272,7 +272,7 @@
     .cd:nth-child(3) { background: #28c840; }
 
     .card-canvas {
-      background: linear-gradient(135deg, #1a0533, #0f172a);
+      background: linear-gradient(135deg, #020d18, #071520);
       border-radius: 10px;
       height: 180px;
       position: relative;
@@ -286,7 +286,7 @@
       animation: csFloat 4s ease-in-out infinite alternate;
     }
     .cs-1 { width: 90px; height: 90px; background: linear-gradient(135deg, var(--primary), var(--accent)); top: 18px; left: 28px; }
-    .cs-2 { width: 60px; height: 60px; background: linear-gradient(135deg, #ec4899, #f97316); bottom: 18px; right: 28px; animation-delay: -2s; }
+    .cs-2 { width: 60px; height: 60px; background: linear-gradient(135deg, #f97316, #fbbf24); bottom: 18px; right: 28px; animation-delay: -2s; }
     .cs-3 { width: 42px; height: 42px; background: linear-gradient(135deg, #4ade80, #06b6d4); top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: -1s; }
 
     @keyframes csFloat {
@@ -352,11 +352,11 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, rgba(124,58,237,.08), transparent);
+      background: linear-gradient(135deg, rgba(8,145,178,.08), transparent);
       opacity: 0;
       transition: opacity var(--t);
     }
-    .feat-card:hover { border-color: var(--primary); box-shadow: 0 20px 50px rgba(124,58,237,.2); }
+    .feat-card:hover { border-color: var(--primary); box-shadow: 0 20px 50px rgba(8,145,178,.2); }
     .feat-card:hover::after { opacity: 1; }
 
     .feat-icon {
@@ -411,7 +411,7 @@
     .svc-icon {
       font-size: 1.35rem;
       width: 44px; height: 44px;
-      background: rgba(124,58,237,.14);
+      background: rgba(8,145,178,.14);
       border-radius: 10px;
       display: grid;
       place-items: center;
@@ -484,7 +484,7 @@
       cursor: default;
     }
     .testi-card:hover { box-shadow: 0 28px 60px rgba(0,0,0,.35); }
-    .testi-card.featured { border-color: var(--primary); box-shadow: 0 0 30px rgba(124,58,237,.2); }
+    .testi-card.featured { border-color: var(--primary); box-shadow: 0 0 30px rgba(8,145,178,.2); }
 
     .stars { display: flex; gap: 3px; color: #fbbf24; font-size: .9rem; margin-bottom: .9rem; }
 
@@ -524,7 +524,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 50% 50%, rgba(124,58,237,.14) 0%, transparent 70%);
+      background: radial-gradient(ellipse at 50% 50%, rgba(8,145,178,.14) 0%, transparent 70%);
     }
     .cta-inner { text-align: center; position: relative; z-index: 1; }
     .cta-inner .section-title { margin-inline: auto; max-width: 640px; }
@@ -570,7 +570,7 @@
     }
     .social-btn:hover {
       border-color: var(--primary);
-      background: rgba(124,58,237,.15);
+      background: rgba(8,145,178,.15);
       color: var(--glow);
       transform: translateY(-2px);
     }
@@ -828,7 +828,7 @@
       <div class="features-grid">
 
         <div class="feat-card reveal">
-          <div class="feat-icon" style="background:linear-gradient(135deg,rgba(124,58,237,.25),rgba(168,85,247,.15));">
+          <div class="feat-icon" style="background:linear-gradient(135deg,rgba(8,145,178,.25),rgba(6,182,212,.15));">
             &#x1F3AF;
           </div>
           <h3 class="feat-title">Desain Berbasis Strategi</h3>
@@ -839,7 +839,7 @@
         </div>
 
         <div class="feat-card reveal" style="transition-delay:.1s">
-          <div class="feat-icon" style="background:linear-gradient(135deg,rgba(236,72,153,.25),rgba(249,115,22,.15));">
+          <div class="feat-icon" style="background:linear-gradient(135deg,rgba(249,115,22,.25),rgba(251,191,36,.15));">
             &#x26A1;
           </div>
           <h3 class="feat-title">Pengerjaan Super Cepat</h3>
@@ -911,15 +911,15 @@
         <!-- Kanan -->
         <div class="portfolio-grid reveal-right" style="transition-delay:.15s">
           <div class="port-thumb">
-            <div class="port-bg" style="background:linear-gradient(135deg,#1e1e2e,#2d1b69);">&#x1F3A8;</div>
+            <div class="port-bg" style="background:linear-gradient(135deg,#0b1f2e,#012a3d);">&#x1F3A8;</div>
             <span class="port-label">Brand Identity</span>
           </div>
           <div class="port-thumb">
-            <div class="port-bg" style="background:linear-gradient(135deg,#0f172a,#7c3aed);">&#x1F4F1;</div>
+            <div class="port-bg" style="background:linear-gradient(135deg,#071520,#0891b2);">&#x1F4F1;</div>
             <span class="port-label">Social Media</span>
           </div>
           <div class="port-thumb">
-            <div class="port-bg" style="background:linear-gradient(135deg,#1a0533,#ec4899);">&#x1F5A8;</div>
+            <div class="port-bg" style="background:linear-gradient(135deg,#1a0a00,#f97316);">&#x1F5A8;</div>
             <span class="port-label">Print Design</span>
           </div>
           <div class="port-thumb">
@@ -953,7 +953,7 @@
             Tim sangat responsif dan paham betul visi kami sejak briefing pertama.
           </p>
           <div class="testi-author">
-            <div class="avatar" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">AR</div>
+            <div class="avatar" style="background:linear-gradient(135deg,#0e7490,#0891b2);">AR</div>
             <div>
               <div class="author-name">Andi Rahardja</div>
               <div class="author-role">CEO — Kopi Nusantara</div>
@@ -968,7 +968,7 @@
             Desain packaging produk kami sekarang banyak dipuji customer. Sangat rekomendasikan!
           </p>
           <div class="testi-author">
-            <div class="avatar" style="background:linear-gradient(135deg,#ec4899,#f97316);">SA</div>
+            <div class="avatar" style="background:linear-gradient(135deg,#ea580c,#f97316);">SA</div>
             <div>
               <div class="author-name">Sari Amelia</div>
               <div class="author-role">Founder — Serum Loka</div>
@@ -983,7 +983,7 @@
             jadi jauh lebih rapi. ROI-nya jelas terasa dari peningkatan engagement dan followers.
           </p>
           <div class="testi-author">
-            <div class="avatar" style="background:linear-gradient(135deg,#4ade80,#06b6d4);color:#0d0d14;">BW</div>
+            <div class="avatar" style="background:linear-gradient(135deg,#4ade80,#06b6d4);color:#040d12;">BW</div>
             <div>
               <div class="author-name">Budi Wicaksono</div>
               <div class="author-role">Marketing Lead — TechMart ID</div>
